@@ -4,10 +4,10 @@
 
 ## Index
 
-### user Classes
+### Classes
 
 * [UserEntity](classes/userentity.md)
 
-### user Interfaces
+### Interfaces
 
 * [User](interfaces/user.md)

@@ -33,7 +33,7 @@ User entity
 
 \+ **new UserEntity**(`firstName`: string, `lastName`: string): *[UserEntity](userentity.md)*
 
-Defined in user-entity.ts:17
+Defined in user-entity.ts:16
 
 Initialize a new user
 
@@ -52,7 +52,7 @@ Name | Type | Description |
 
 • **firstName**: *string*
 
-Defined in user-entity.ts:12
+Defined in user-entity.ts:11
 
 The first name of the user
 
@@ -62,7 +62,7 @@ ___
 
 • **lastName**: *string*
 
-Defined in user-entity.ts:17
+Defined in user-entity.ts:16
 
 The last name of the user
 
@@ -72,7 +72,7 @@ The last name of the user
 
 ▸ **fullName**(): *string*
 
-Defined in user-entity.ts:33
+Defined in user-entity.ts:32
 
 get the full name of the user `[first name] [last name]`
 
