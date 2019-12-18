@@ -2,7 +2,7 @@
 
 # Class: User
 
-User class
+User entity
 
 ## Hierarchy
 
