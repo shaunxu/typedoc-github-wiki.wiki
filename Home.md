@@ -6,8 +6,8 @@
 
 ### Classes
 
-* [UserEntity](classes/userentity.md)
+* [UserEntity](wiki/userentity)
 
 ### Interfaces
 
-* [User](interfaces/user.md)
+* [User](wiki/user)
