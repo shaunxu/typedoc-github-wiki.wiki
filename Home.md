@@ -1,4 +1,4 @@
-[typedoc-github-wiki](README.md) › [Globals](globals.md)
+[typedoc-github-wiki](README.md)
 
 # typedoc-github-wiki
 

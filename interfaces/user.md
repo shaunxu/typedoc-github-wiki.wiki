@@ -1,4 +1,4 @@
-[typedoc-github-wiki](../README.md) › [Globals](../globals.md) › [User](user.md)
+[typedoc-github-wiki](../README.md) › [User](user.md)
 
 # Interface: User
 

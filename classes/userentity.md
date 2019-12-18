@@ -1,4 +1,4 @@
-[typedoc-github-wiki](../README.md) › [Globals](../globals.md) › [UserEntity](userentity.md)
+[typedoc-github-wiki](../README.md) › [UserEntity](userentity.md)
 
 # Class: UserEntity
 
