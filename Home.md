@@ -4,10 +4,10 @@
 
 ## Index
 
-### Classes
+### user Classes
 
-* [UserEntity](wiki/userentity)
+* [UserEntity](classes/userentity.md)
 
-### Interfaces
+### user Interfaces
 
-* [User](wiki/user)
+* [User](interfaces/user.md)
